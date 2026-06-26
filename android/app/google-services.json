@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142836608229",
+    "project_id": "bizflow-23569",
+    "storage_bucket": "bizflow-23569.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142836608229:android:355eb34970cb8c3fcdf80c",
+        "android_client_info": {
+          "package_name": "com.example.BizFlow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY0y5EXixKP12Y72kaAuRJW3RRQoOy4g4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
